@@ -1,0 +1,25 @@
+{
+  "name": "env-diff",
+  "version": "0.1.0",
+  "description": "A dependency-free CLI for comparing environment files and finding configuration drift.",
+  "type": "module",
+  "bin": {
+    "env-diff": "./bin/env-diff.js"
+  },
+  "scripts": {
+    "test": "node --test --test-isolation=none",
+    "check": "node --check bin/env-diff.js && node --check src/cli.js && node --check src/analyzer.js && node --check src/dotenv.js && node --check src/reporter.js"
+  },
+  "keywords": [
+    "env",
+    "dotenv",
+    "cli",
+    "configuration",
+    "developer-tools"
+  ],
+  "author": "",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}
