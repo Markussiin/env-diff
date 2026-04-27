@@ -33,6 +33,12 @@ Or compare custom files:
 node bin/env-diff.js --template .env.example --target .env.production
 ```
 
+Run the included example:
+
+```bash
+node bin/env-diff.js --template examples/template.env --target examples/local.env --no-color
+```
+
 ## CLI Usage
 
 ```bash
@@ -99,4 +105,3 @@ This project intentionally avoids runtime dependencies so it is easy to inspect,
 ## License
 
 MIT
-
